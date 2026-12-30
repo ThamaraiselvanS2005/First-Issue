@@ -1,0 +1,15 @@
+[
+  {
+    "title": "Prism",
+    "description": "Test multilingual interfaces for clipped labels and missing translation placeholders. First-time contributors can reproduce a bug with two JSON files and write a regression test using Node.js.",
+    "liveUrl": "https://thamaraiselvans2005.github.io/prism/",
+    "repoUrl": "https://github.com/ThamaraiselvanS2005/prism",
+    "techStack": [
+      "JavaScript",
+      "Node.js",
+      "Playwright",
+      "HTML",
+      "CSS"
+    ]
+  }
+]
